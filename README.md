@@ -216,7 +216,7 @@ The proposed system can help reduce manual inspection, provide early warnings, a
 
 The system can be further improved by adding advanced features such as:
 
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/f3f5d0e1-df4e-424c-bacf-9187ee9da677" />
+
 
 - IoT-based remote monitoring through a mobile application.
 - GPS-based drainage location tracking.
@@ -230,7 +230,7 @@ These improvements can make the system more intelligent, reliable, and suitable 
 
 # OUTPUT
 
-
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/f3f5d0e1-df4e-424c-bacf-9187ee9da677" />
 The expected output of the Smart Water Drainage System is the continuous monitoring of water levels using two ultrasonic sensors.
 
 When normal water flow is detected, the system remains in monitoring mode. When a possible blockage is identified due to a significant difference between upstream and downstream water levels, the buzzer generates an alert.
